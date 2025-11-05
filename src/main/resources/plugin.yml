@@ -1,0 +1,30 @@
+name: BattleBeasts
+main: fr.arnaud.battlebeasts.BattleBeasts
+version: 1.0-ALPHA
+api-version: 1.13
+author: Arnaud
+depend:
+  - WorldEdit
+  - NBTAPI
+commands:
+  bb:
+    description: BattleBeasts main command.
+    usage: /bb
+  equip:
+    description: Equips a weapon onto a card.
+    usage: /equip <card_slot> <weapon_id>
+  vault:
+    description: Open the profile's vault.
+    usage: /vault
+  boss:
+    description: Open the bosses menu.
+    usage: /boss
+  hatcher:
+    description: Open the hatcher menu.
+    usage: /hatcher
+  cards:
+    description: Creates and place cards in deck.
+    usage: /cards
+  items:
+    description: Adds vials and weapons to your vault.
+    usage: /items

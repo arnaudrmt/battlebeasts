@@ -1,0 +1,186 @@
+# = an=============================================================== #
+#                  BattleBeasts Weapon Definitions                  #
+# ================================================================= #
+
+weapons:
+  # ----------------------------------------------------------------- #
+  #                       BERSERKER WEAPONS                           #
+  # ----------------------------------------------------------------- #
+  bloodlust_axe:
+    display-name: "&cBloodlust Axe"
+    material: "IRON_AXE"
+    required-type: "BERSERKER"
+    bonus-stats:
+      strength: 15
+      crit-chance: 10
+    lore:
+      - "&7Stained with the fury of countless battles."
+      - ""
+      - "&6Ability: Rampage &e(Passive)"
+      - "&7Gains increased attack speed"
+      - "&7as health is lost."
+    ability:
+      type: "RAMPAGE"
+
+  giants_blade:
+    display-name: "&7Giant's Blade"
+    material: "STONE_SWORD"
+    required-type: "BERSERKER"
+    bonus-stats:
+      strength: 25
+      speed: -2
+    lore:
+      - "&7Carved from the femur of a fallen titan."
+      - ""
+      - "&6Ability: Cleave &e(On-Hit)"
+      - "&7Every 4th attack strikes nearby"
+      - "&7enemies for 50% damage."
+    ability:
+      type: "CLEAVE"
+
+  # ----------------------------------------------------------------- #
+  #                         TANK WEAPONS                              #
+  # ----------------------------------------------------------------- #
+  bulwark_of_ages:
+    display-name: "&bBulwark of Ages"
+    material: "SHIELD"
+    required-type: "TANK"
+    bonus-stats:
+      health: 100
+      defense: 25
+    lore:
+      - "&7Has withstood the sieges of a thousand years."
+      - ""
+      - "&6Ability: Retaliate &e(Passive)"
+      - "&7Has a 30% chance to reflect 25% of"
+      - "&7damage taken from melee attacks."
+    ability:
+      type: "RETALIATE"
+
+  earthshatter_hammer:
+    display-name: "&6Earthshatter Hammer"
+    material: "GOLDEN_AXE"
+    required-type: "TANK"
+    bonus-stats:
+      health: 50
+      strength: 10
+    lore:
+      - "&7The impact echoes with the mountain's wrath."
+      - ""
+      - "&6Ability: Seismic Slam &e(Active)"
+      - "&7Leap to a location, stunning"
+      - "&7all nearby enemies on impact."
+      - "&8Cooldown: 12 seconds"
+    ability:
+      type: "SEISMIC_SLAM"
+      cooldown: 12
+
+  # ----------------------------------------------------------------- #
+  #                         ARCHER WEAPONS                            #
+  # ----------------------------------------------------------------- #
+  longbow_of_the_gale:
+    display-name: "&fLongbow of the Gale"
+    material: "BOW"
+    required-type: "ARCHER"
+    bonus-stats:
+      attack-speed: 15
+      crit-chance: 5
+    lore:
+      - "&7Strung with the sinew of a storm cloud."
+      - ""
+      - "&6Ability: Rapid Fire &e(Active)"
+      - "&7For 3 seconds, your attack"
+      - "&7speed is massively increased."
+      - "&8Cooldown: 10 seconds"
+    ability:
+      type: "RAPID_FIRE"
+      cooldown: 10
+
+  venomlaced_shortbow:
+    display-name: "&aVenomlaced Shortbow"
+    material: "BOW"
+    required-type: "ARCHER"
+    bonus-stats:
+      strength: 10
+      speed: 3
+    lore:
+      - "&7Dipped in the venom of the Blight Spitter."
+      - ""
+      - "&6Ability: Corrosive Tip &e(On-Hit)"
+      - "&7Attacks reduce the target's defense."
+      - "&7This effect stacks up to 5 times."
+    ability:
+      type: "CORROSIVE_TIP"
+
+  # ----------------------------------------------------------------- #
+  #                          MAGE WEAPONS                             #
+  # ----------------------------------------------------------------- #
+  scepter_of_frost:
+    display-name: "&bScepter of Frost"
+    material: "STICK"
+    required-type: "MAGE"
+    bonus-stats:
+      health: 30
+      strength: 10
+    lore:
+      - "&7Contains the heart of a winter storm."
+      - ""
+      - "&6Ability: Frost Nova &e(Active)"
+      - "&7Unleashes a ring of ice, slowing"
+      - "&7all nearby enemies."
+      - "&8Cooldown: 8 seconds"
+    ability:
+      type: "FROST_NOVA"
+      cooldown: 8
+
+  staff_of_meteorites:
+    display-name: "&6Staff of Meteorites"
+    material: "BLAZE_ROD"
+    required-type: "MAGE"
+    bonus-stats:
+      strength: 20
+    lore:
+      - "&7A shard of a fallen star, still burning."
+      - ""
+      - "&6Ability: Meteor Shower &e(Active)"
+      - "&7Calls down 3 meteors that strike"
+      - "&7random enemies for area damage."
+      - "&8Cooldown: 15 seconds"
+    ability:
+      type: "METEOR_SHOWER"
+      cooldown: 15
+
+  # ----------------------------------------------------------------- #
+  #                         SUPPORT WEAPONS                           #
+  # ----------------------------------------------------------------- #
+  staff_of_renewal:
+    display-name: "&aStaff of Renewal"
+    material: "BONE"
+    required-type: "SUPPORT"
+    bonus-stats:
+      health: 50
+    lore:
+      - "&7Grown from a seed of the World Tree."
+      - ""
+      - "&6Ability: Healing Aura &e(Passive)"
+      - "&7Every 5 seconds, heals the most"
+      - "&7wounded ally for a small amount."
+    ability:
+      type: "HEALING_AURA"
+
+  codex_of_disruption:
+    display-name: "&5Codex of Disruption"
+    material: "BOOK"
+    required-type: "SUPPORT"
+    bonus-stats:
+      defense: 15
+    lore:
+      - "&7Scribed with forbidden words that unravel magic."
+      - ""
+      - "&6Ability: Mana Burn &e(Active)"
+      - "&7Silences the strongest enemy,"
+      - "&7preventing them from using abilities."
+      - "&8Cooldown: 10 seconds"
+    ability:
+      type: "MANA_BURN"
+      cooldown: 10

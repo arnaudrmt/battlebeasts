@@ -1,0 +1,205 @@
+# ================================================================= #
+#                     BattleBeasts Card Definitions                 #
+# ================================================================= #
+
+cards:
+  # ----------------------------------------------------------------- #
+  #                         STARTER CARDS                             #
+  # ----------------------------------------------------------------- #
+  skeleton:
+    display-name: "&fSkeleton Archer"
+    type: ARCHER
+    entity-type: "SKELETON"
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWFjMTViYmRjNzAwZGJjNWQ3NjllMWZmNzBmYmQ1YTgxOTI3YjIzMGZlMzczYjQxYjU3NmRiODVhODc2OTIyYyJ9fX0="
+    lore:
+      - "&7A reliable ranged attacker."
+      - "&7Keeps its distance and picks off targets."
+    base-stats:
+      health: 80
+      strength: 18
+      defense: 5
+      attack-speed: 12
+      crit-chance: 10
+      speed: 7
+
+  zombie:
+    display-name: "&2Undead Brawler"
+    type: BERSERKER
+    entity-type: "ZOMBIE"
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzRiYmVhZTUwNjZkYTE1YWMxMGI2ZTdiZDRkZDNkMTdiNzkzODY0MmFlZGE0MjZjMWE2NWUwMTZlYzkwMWE1ZCJ9fX0="
+    lore:
+      - "&7A straightforward melee fighter."
+      - "&7Tough and relentless."
+    base-stats:
+      health: 120
+      strength: 15
+      defense: 12
+      attack-speed: 8
+      crit-chance: 5
+      speed: 6
+
+  witch:
+    display-name: "&5Hexer"
+    type: MAGE
+    entity-type: "WITCH"
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjEwMDVlY2I2OGIzZGY3MThlNzQwYjk5NGE2M2I4ODM2NDk0YTQ5OTJkMzYzZWEzODAxYzM5YjZhZTM2N2M2OCJ9fX0="
+    lore:
+      - "&7A ranged spellcaster that attacks"
+      - "&7from a safe distance."
+    base-stats:
+      health: 75
+      strength: 20
+      defense: 2
+      attack-speed: 10
+      crit-chance: 5
+      speed: 7
+
+  # ----------------------------------------------------------------- #
+  #                        BOSS REWARD CARDS                          #
+  # ----------------------------------------------------------------- #
+  creeper:
+    display-name: "&5Abyssal Creeper"
+    type: MAGE
+    entity-type: "CREEPER"
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTM5NGIzOTIxM2RlMmY1MmZmZjU1YjAxZWJkNTk4MDNkNjU4ZWRjOThiZTVjMGJhNGE5MDk3YzBkNWM2MmQ1ZSJ9fX0="
+    lore:
+      - "&7An unstable creature born from the void."
+      - "&7Deals explosive area damage."
+    base-stats:
+      health: 90
+      strength: 45
+      defense: 5
+      attack-speed: 4
+      crit-chance: 10
+      speed: 6
+
+  vex:
+    display-name: "&bVex Soul"
+    type: BERSERKER
+    entity-type: "VEX"
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmIwYTZhNWY2ZDAwNzMxODVjOTUwYTFiNTc0NDRiYTZhODdmNDM2MWNiMjIxZDg3YjA2Mzc5MDNkYzFjNmU1MiJ9fX0="
+    lore:
+      - "&7A swift, ethereal spirit that phases"
+      - "&7through obstacles to strike its target."
+    base-stats:
+      health: 60
+      strength: 22
+      defense: 0
+      attack-speed: 18
+      crit-chance: 15
+      speed: 9
+
+  cave_spider:
+    display-name: "&2Blight Spitter"
+    type: ARCHER
+    entity-type: "CAVE_SPIDER"
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjUxMWU0NDgzZDhmMThjMDg0MGUwNjMzMjcxYmNkNGVkZmI1NjEwMzkxODg3ZjI0Mzc1MjNhMjAzMjI3M2E3NSJ9fX0="
+    lore:
+      - "&7Inflicts a debilitating poison that"
+      - "&7weakens its foes over time."
+    base-stats:
+      health: 100
+      strength: 12
+      defense: 10
+      attack-speed: 11
+      crit-chance: 5
+      speed: 8
+
+  wither_skeleton:
+    display-name: "&8Withering Reaper"
+    type: BERSERKER
+    entity-type: "WITHER_SKELETON"
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjlkYzM4YTY4ODQyNWExM2Y0NDU5NjRmZWVmN2NjMmNkYzk0YmQ1ZjMwYTBiM2E2OWYxYWVjYzk0YmQyNGQxZiJ9fX0="
+    lore:
+      - "&7A fearsome warrior whose strikes"
+      - "&7cause a life-draining withering effect."
+    base-stats:
+      health: 130
+      strength: 19
+      defense: 15
+      attack-speed: 9
+      crit-chance: 12
+      speed: 7
+
+  enderman:
+    display-name: "&5End-Rager"
+    type: BERSERKER
+    entity-type: "ENDERMAN"
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTI5NGQ1YzhiZmE4NDU4MzFkNzE5NzMwOWQ2OWY4ODQ0ZTdkYThkZWQyODhkZjk3NzcxYjQzOTYxMzAzZjZhNyJ9fX0="
+    lore:
+      - "&7A teleporting terror that grows stronger"
+      - "&7the longer it remains in combat."
+    base-stats:
+      health: 150
+      strength: 16
+      defense: 8
+      attack-speed: 10
+      crit-chance: 10
+      speed: 8
+
+  # ----------------------------------------------------------------- #
+  #                      ADDITIONAL CARDS                           #
+  # ----------------------------------------------------------------- #
+  husk:
+    display-name: "&6Desert Nomad"
+    type: TANK
+    entity-type: "HUSK"
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2VjMTAwY2RmMWM3OTc5NjI1N2M5YzVmZmYyNWJiMjJiYzI5OTg5YzM3YWUwMDU0OTkwZGM2YWZkZTcwNDYxIn19fQ=="
+    lore:
+      - "&7A durable front-line unit that"
+      - "&7inflicts a hunger effect, slowing enemy attacks."
+    base-stats:
+      health: 200
+      strength: 10
+      defense: 20
+      attack-speed: 6
+      crit-chance: 0
+      speed: 5
+
+  stray:
+    display-name: "&bGlacial Marksman"
+    type: ARCHER
+    entity-type: "STRAY"
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmVhNmVlMDFlNDk1YjZhNzEwYjhhNWI0NzBkYzI2MzMyZmVhOTk5MzM1NGEwM2UwZjZjM2RjMzMwMGU4Y2Y5ZSJ9fX0="
+    lore:
+      - "&7Its chilling arrows slow the movement"
+      - "&7and attack speed of its targets."
+    base-stats:
+      health: 70
+      strength: 15
+      defense: 8
+      attack-speed: 13
+      crit-chance: 8
+      speed: 7
+
+  evoker:
+    display-name: "&dEvoker Adept"
+    type: SUPPORT
+    entity-type: "EVOKER"
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzJiOTY3OTI2M2QzMzVkOTAxZjEzMjgyMDA4NWJhYmM5NjQ1OWZlZjNmYjM4MjczYWRiMTMwZGUxZTA3YWE1ZiJ9fX0="
+    lore:
+      - "&7A powerful support mage that summons"
+      - "&7small, vexing allies to aid in battle."
+    base-stats:
+      health: 90
+      strength: 5
+      defense: 10
+      attack-speed: 5
+      crit-chance: 0
+      speed: 6
+
+  blaze:
+    display-name: "&eBlaze Caller"
+    type: MAGE
+    entity-type: "BLAZE"
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2QyYTViNGIxMDliZDc4OGVkYmEwMTcxZDBhYWI4YTU1MzA1YWMyZjU2MTg0ZGY3MGEzMTljZDQ4OGEzNmMzZSJ9fX0="
+    lore:
+      - "&7Hovers above the battlefield, launching"
+      - "&7bursts of three fireballs at its foes."
+    base-stats:
+      health: 85
+      strength: 25
+      defense: 10
+      attack-speed: 7
+      crit-chance: 5
+      speed: 7

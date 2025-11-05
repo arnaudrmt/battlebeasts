@@ -1,0 +1,10 @@
+# ================================================================= #
+#                 BattleBeasts Plugin Configuration                 #
+# ================================================================= #
+
+database:
+  host: "localhost"
+  port: 5432
+  name: "battlebeasts_db"
+  username: "postgres"
+  password: "battlebeasts"

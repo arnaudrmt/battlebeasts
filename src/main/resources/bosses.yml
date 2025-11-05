@@ -1,0 +1,90 @@
+# ================================================================= #
+#                  BattleBeasts Boss Definitions                  #
+# ================================================================= #
+
+bosses:
+  abyssal_creeper:
+    display-name: "&5The Heart of the Maw"
+    entity-type: "CREEPER"
+    reward-egg-id: "creeper_egg"
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTBlMjZlMGM3OTIxMWRmNmZjOWM0NTVmMTA4MzM1OWIyMzFlZWM2MTY1YzBiMThkNmUyNGJkYjMxZDA2ZWRmYiJ9fX0="
+    lore:
+      - "&7An unstable creature of the void."
+      - "&7Be wary of its explosive energy and"
+      - "&7the children it leaves behind."
+      - ""
+      - "&eClick to challenge!"
+    base-stats:
+      health: 8000
+      strength: 120
+      defense: 80
+      speed: 4
+
+  blight_spitter:
+    display-name: "&2The Blight Spitter"
+    entity-type: "CAVE_SPIDER"
+    reward-egg-id: "cave_spider_egg" # Corrected egg ID
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjlkZmFjNTc5YzM4MWJiNjE5NDQ1OTI3MGU5NTM5MjU3ZTEyZDk3ZjkyMTQ4YTViZDdmYTI3NjU5MmFmYWIzNyJ9fX0="
+    lore:
+      - "&7A bloated matriarch that corrupts the"
+      - "&7very ground it walks on."
+      - "&7A battle of attrition and positioning."
+      - ""
+      - "&eClick to challenge!"
+    base-stats:
+      health: 12000
+      strength: 90
+      defense: 200
+      speed: 7
+
+  cursed_soul:
+    display-name: "&dThe Cursed Soul"
+    entity-type: "VEX"
+    reward-egg-id: "vex_egg"
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmIwYTZhNWY2ZDAwNzMxODVjOTUwYTFiNTc0NDRiYTZhODdmNDM2MWNiMjIxZDg3YjA2Mzc5MDNkYzFjNmU1MiJ9fX0="
+    lore:
+      - "&7An ethereal stalker that phases"
+      - "&7between realities."
+      - "&7A fight of mobility and misdirection."
+      - ""
+      - "&eClick to challenge!"
+    base-stats:
+      health: 10000
+      strength: 150
+      defense: 50
+      speed: 10
+
+  shadowmancer:
+    display-name: "&8The Shadowmancer"
+    entity-type: "WITHER_SKELETON"
+    reward-egg-id: "wither_skeleton_egg"
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzJlNmU0NTEwMGQzM2RjMDcyMDE4YzU1OGFiNDkyNTU1ZGE1NDRkYjJjNDBkNjRhMjY2ZTJlNTlkNzUwZjY0NiJ9fX0="
+    lore:
+      - "&7A master of undeath who wields the"
+      - "&7power of souls and commands legions."
+      - "&7An endurance test of survival and"
+      - "&7horde management."
+      - ""
+      - "&eClick to challenge!"
+    base-stats:
+      health: 20000
+      strength: 180
+      defense: 250
+      speed: 6
+
+  end_rager:
+    display-name: "&5The End-Rager"
+    entity-type: "ENDERMAN"
+    reward-egg-id: "enderman_egg"
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjQzNDZjNWU0NDAzOWE1MDVlNWIxNmRiYTVlYzg0YjNhMzc5NzA5ZmIzMmI4NDI3ZDI5MzY2YTVlYTAzNmZiIn19fQ=="
+    lore:
+      - "&7A being of pure rage that grows"
+      - "&7stronger with every passing moment."
+      - "&7Defeat it quickly, or be consumed."
+      - ""
+      - "&eClick to challenge!"
+    base-stats:
+      health: 25000
+      strength: 100
+      defense: 150
+      speed: 8

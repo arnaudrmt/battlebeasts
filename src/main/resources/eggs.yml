@@ -1,0 +1,40 @@
+# ================================================================= #
+#                  BattleBeasts Egg Definitions                   #
+# ================================================================= #
+# Hatch times are in seconds.
+# 600s = 10 minutes
+# 3600s = 1 hour
+# 21600s = 6 hours
+# 86400s = 24 hours
+# ================================================================= #
+
+eggs:
+  creeper_egg:
+    display-name: "&5Abyssal Creeper Egg"
+    mob-id: "creeper"
+    hatch-time-seconds: 900
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODdjNjNkOTA3OWI3NWY5MDk3OTc4M2NmMDdjYTcyNmY2NWUzMDI0NDE1YWM2MjJhN2M5MDZjZDI1MDgyYWYifX19"
+
+  cave_spider_egg:
+    display-name: "&2Blight Spitter Egg"
+    mob-id: "cave_spider"
+    hatch-time-seconds: 3600
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTY2MTcxMzEyNTBlNTc4MzMzYTQ0MWZkZjRhNWI4YzYyMTYzNjQwYTlkMDZjZDY3ZGI4OTAzMWQwM2FjY2Y2In19fQ=="
+
+  vex_egg:
+    display-name: "&bCursed Soul Egg"
+    mob-id: "vex"
+    hatch-time-seconds: 10800
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGM3ZWI4NjFmZDk5OTliZjg3YTMwMGUzZGRkMDNjNTczMTNkZGZiYTIyMWQxYzdkNGJkNjJjZWYzMTQ0NmNhMSJ9fX0="
+
+  wither_skeleton_egg:
+    display-name: "&8Shadowmancer Egg"
+    mob-id: "wither_skeleton"
+    hatch-time-seconds: 21600
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzM3MjIzZDAxOTA2YWI2M2FmMWExNTk4ODM0M2I4NjM3ZTg1OTMwYjkwNWMzNTEyNWI1NDViMzk4YzU5ZTFjNSJ9fX0="
+
+  enderman_egg:
+    display-name: "&5End-Rager Egg"
+    mob-id: "enderman"
+    hatch-time-seconds: 43200
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzdjMGQwMTBkZDBlNTEyZmZlYTEwOGQ3YzVmZTY5ZDU3NmMzMWVjMjY2Yzg4NGI1MWVjMGIyOGNjNDU3In19fQ=="
